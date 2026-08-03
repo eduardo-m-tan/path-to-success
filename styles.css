@@ -5,9 +5,8 @@
 
 /* CSS RESET */
 * {
-    display: block;
     margin: 0;
-    padding: 0;
+    padding: 0px;
     box-sizing: border-box;
 }
 a {
@@ -31,6 +30,35 @@ ul, ol {
 /* GLOBAL STYLES (Mobile First) */
 body {
     font-family: 'Inter', sans-serif;
+    max-width: 450px;
+    color: var(--white);
+    background-color: var(--lavender);
+    margin: 0 auto;
+}
+header, main, footer {
+    background-color: var(--purple);
+}
+header {
+    text-align: center;
+    padding: 30px;
+}
+header p {
+    font-size: 1em;
+    font-style: italic;
+}
+main section {
+    padding: 0 10px;
+}
+#services section{
+    background-color: var(--white);
+    color: var(--dark-gray);
+    margin: 15px;
+    border-radius: 10px;
+    padding: 25px;
+}
+#chooseUs, #firstStep {
+    background-color: var(--pink);
+    padding: 10px;
 }
 h1, h2 {
     font-family: 'Kavoon', cursive;
@@ -40,13 +68,106 @@ h1 {
 }
 h2 {
     font-size: 2em;
+    margin: 0 10px;
+    letter-spacing: 1px;
 }
 nav h2 {
     font-size: 1.5em;
+    color: var(--dark-gray);
+    font-family: 'Inter', sans-serif;
+    font-style: italic;
+}
+nav {
+    background-color: var(--yellow);
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: 900;
+    padding: 10px;
+}
+nav a {
+    display: block;
+    background-color: var(--white);
+    margin: 10px 20px;
+    padding: 15px;
 }
 h3 {
     font-size: 1.5em;
+    color: var(--yellow);
+    margin: 0px 10px;
 }
 h4 {
     font-size: 1.15em;
+    color: var(--purple);
+    margin: 10px 0;
 }
+main section h2 {
+    padding-top: 10px;
+}
+#chooseUs li {
+    display: inline-block;
+    color: var(--dark-gray);
+    border-radius: 10px;
+    text-align: center;
+    width: 47%;
+    margin: 5px;
+    font-weight: bolder;
+    vertical-align: top;
+}
+#personalizedApproach {
+    background-color: var(--teal);
+    padding: 30px 20px;
+}
+#provenResults {
+    background-color: var(--lavender);
+    padding: 30px 20px 50px;
+}
+#supportiveEnvironment {
+    background-color: var(--yellow);
+    padding: 30px 20px;
+}
+#flexibleOptions {
+    background-color: var(--white);
+    padding: 30px 20px 50px;
+}
+table {
+    margin: 10px auto;
+    color: var(--dark-gray);
+}
+table, th, td {
+    border: 2px solid var(--yellow);
+    border-collapse: collapse;
+}
+table th {
+    background-color: var(--yellow);
+    padding: 10px;
+}
+table td {
+    background-color: var(--white);
+    padding: 15px;
+}
+#firstStep p, #firstStep h2 {
+    margin: 0 10px;
+}
+#firstStep a {
+    display: block;
+    background-color: var(--white);
+    margin: 5px 20px;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 5px 5px var(--dark-gray);
+    color: var(--dark-gray);
+    font-weight: bolder;
+}
+footer {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    font-size: 0.8em;
+    padding: 40px 20px;
+}
+footer a {
+    text-decoration: underline;
+    color: var(--white);
+}
+
