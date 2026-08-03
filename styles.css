@@ -90,6 +90,10 @@ nav a {
     margin: 10px 20px;
     padding: 15px;
 }
+nav a:hover {
+    background-color: var(--purple);
+    color: var(--white);
+}
 h3 {
     font-size: 1.5em;
     color: var(--yellow);
@@ -158,6 +162,10 @@ table td {
     box-shadow: 5px 5px var(--dark-gray);
     color: var(--dark-gray);
     font-weight: bolder;
+}
+#firstStep a:hover {
+    color: var(--white);
+    background-color: var(--purple);
 }
 footer {
     display: flex;
